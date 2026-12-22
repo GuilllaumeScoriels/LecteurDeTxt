@@ -104,6 +104,6 @@ dependencies { //Liste de toutes les bibliothèques que ton projet utilise.
     implementation("com.tom-roush:pdfbox-android:2.0.27.0")
     implementation ("androidx.lifecycle:lifecycle-viewmodel-compose:2.6.2")
     implementation ("androidx.compose.animation:animation:1.6.7") // adapte la version à ton BOM
-    implementation ("androidx.compose.material:material-icons-extended:<version>")
+    implementation("androidx.compose.material:material-icons-extended") // version fournie par le BOM Compose
 
 }
